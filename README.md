@@ -2,7 +2,7 @@
 
 **`Quality Assurance (QA) Engineer`**
 
-ING
+ENG
 
 Hi, I’m Beatriz Ferreira Alves, from Paraíba, Brazil.
 I have a technical background in Electrotechnics from IFPB and a degree in Systems Analysis and Development from UNIESP. I also studied Renewable Energy Engineering at UFPB.
